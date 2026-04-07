@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bbva-navy: #072146;
+  --color-bbva-blue: #004481;
+  --color-bbva-light: #1973B8;
+}
+
+body {
+  background-color: #f4f7f9;
+  color: #121212;
+  font-family: sans-serif;
+}
